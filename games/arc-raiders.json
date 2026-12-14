@@ -13,6 +13,17 @@
           "open": "glance"
         }
       ]
+    },
+    {
+      "title": "Maps",
+      "resources": [
+        {
+          "url": "https://metaforge.app/arc-raiders",
+          "name": "MetaForge",
+          "line": "Interactive maps, item database, and quest and blueprint trackers.",
+          "open": "glance"
+        }
+      ]
     }
   ]
 }
