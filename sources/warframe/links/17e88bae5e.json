@@ -1,0 +1,8 @@
+{
+  "section": "Wikis",
+  "url": "https://wiki.warframe.com/",
+  "name": "Warframe Wiki",
+  "line": "Official wiki for frames, weapons, mods, drop tables and quests.",
+  "open": "glance",
+  "order": 1
+}

@@ -1,0 +1,52 @@
+name: build
+
+# After every merge, rebuild index.json and games/<slug>.json from sources/ and commit them.
+# Pull requests only add files under sources/, so they never conflict with each other.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One build at a time; a queued run always builds the newest main.
+concurrency:
+  group: build-main
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run validate
+      - run: npm run build
+      - name: Commit built files
+        run: |
+          git add -A index.json games
+          if git diff --cached --quiet; then
+            echo "Built files already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild index.json and game files"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            # main moved during the build: rebuild on top of it.
+            git fetch origin main
+            git reset --hard origin/main
+            npm run build
+            git add -A index.json games
+            git diff --cached --quiet && exit 0
+            git commit -m "Rebuild index.json and game files"
+          done
+          exit 1

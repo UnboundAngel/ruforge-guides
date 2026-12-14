@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ruforge.app/guides/schema/game-meta.schema.json",
+  "title": "RuForge guide game details (sources/<slug>/game.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "name"],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+    "steamAppId": { "type": "integer", "minimum": 1 },
+    "msStoreId": { "type": "string", "pattern": "^[0-9A-Z]{12}$" },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 100 },
+      "uniqueItems": true
+    },
+    "sections": {
+      "description": "Section titles in the order the app shows them. Sections not listed follow, oldest first.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 48 },
+      "uniqueItems": true
+    }
+  }
+}

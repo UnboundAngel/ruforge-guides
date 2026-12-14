@@ -1,0 +1,8 @@
+{
+  "section": "Tools",
+  "url": "https://modrinth.com/",
+  "name": "Modrinth",
+  "line": "Open source host for mods, shaders, resource packs and modpacks.",
+  "open": "browser",
+  "order": 1
+}

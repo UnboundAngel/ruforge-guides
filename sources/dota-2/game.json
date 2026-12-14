@@ -1,0 +1,9 @@
+{
+  "slug": "dota-2",
+  "name": "Dota 2",
+  "steamAppId": 570,
+  "sections": [
+    "Stats",
+    "Builds"
+  ]
+}

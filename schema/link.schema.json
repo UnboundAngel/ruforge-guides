@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ruforge.app/guides/schema/link.schema.json",
+  "title": "RuForge guide link (sources/<slug>/links/<hash>.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["section", "url", "name", "line", "open"],
+  "properties": {
+    "section": { "type": "string", "minLength": 1, "maxLength": 48 },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "maxLength": 2048
+    },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "line": { "type": "string", "minLength": 1, "maxLength": 160 },
+    "open": { "enum": ["glance", "browser"] },
+    "credit": { "type": "string", "minLength": 1, "maxLength": 48 },
+    "order": { "type": "integer", "minimum": 1 },
+    "added": { "type": "string", "format": "date-time" }
+  }
+}
