@@ -13,6 +13,17 @@
           "open": "glance"
         }
       ]
+    },
+    {
+      "title": "Databases",
+      "resources": [
+        {
+          "url": "https://poe2db.tw/",
+          "name": "PoE2DB",
+          "line": "Searchable database of items, uniques, gems, modifiers and the passive tree.",
+          "open": "glance"
+        }
+      ]
     }
   ]
 }
