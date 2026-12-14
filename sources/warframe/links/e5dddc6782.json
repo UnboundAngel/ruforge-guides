@@ -1,0 +1,8 @@
+{
+  "section": "Trading",
+  "url": "https://warframe.market/",
+  "name": "warframe.market",
+  "line": "Player prices for sets, parts, mods and relics. Trading needs an account.",
+  "open": "browser",
+  "order": 1
+}

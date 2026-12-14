@@ -1,0 +1,8 @@
+{
+  "section": "Maps",
+  "url": "https://pubgmap.io/",
+  "name": "PUBG Map",
+  "line": "Interactive maps with vehicle, boat and loot spawn locations.",
+  "open": "glance",
+  "order": 1
+}

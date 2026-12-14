@@ -2,8 +2,6 @@ name: validate
 
 on:
   pull_request:
-  push:
-    branches: [main]
 
 permissions:
   contents: read
@@ -13,12 +11,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Schema, https, duplicates
+      - name: Schema, https, file names, duplicates
         run: npm run validate
-      - name: index.json up to date
-        run: npm run index:check
+      - name: Built files left alone
+        run: node scripts/guard.mjs "origin/${{ github.base_ref }}"

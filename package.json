@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "index": "node scripts/build-index.mjs",
-    "index:check": "node scripts/build-index.mjs --check"
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "migrate": "node scripts/migrate.mjs"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

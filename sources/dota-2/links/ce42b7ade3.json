@@ -1,0 +1,8 @@
+{
+  "section": "Stats",
+  "url": "https://www.dotabuff.com/",
+  "name": "Dotabuff",
+  "line": "Hero and item win rates, meta trends and match history.",
+  "open": "glance",
+  "order": 1
+}

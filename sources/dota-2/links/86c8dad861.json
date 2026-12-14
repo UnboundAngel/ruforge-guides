@@ -1,0 +1,8 @@
+{
+  "section": "Builds",
+  "url": "https://dota2protracker.com/",
+  "name": "Dota 2 Pro Tracker",
+  "line": "Item and skill builds pulled from pro and top-rank matches.",
+  "open": "glance",
+  "order": 1
+}

@@ -1,0 +1,8 @@
+{
+  "section": "Maps",
+  "url": "https://pzmap.org/",
+  "name": "PZ Map",
+  "line": "Zoomable map of Knox Country for Build 42 and Build 41.",
+  "open": "glance",
+  "order": 1
+}
