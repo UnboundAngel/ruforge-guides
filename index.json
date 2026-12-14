@@ -46,6 +46,11 @@
       "steamAppId": 578080
     },
     {
+      "slug": "rust",
+      "name": "Rust",
+      "steamAppId": 252490
+    },
+    {
       "slug": "warframe",
       "name": "Warframe",
       "steamAppId": 230410
