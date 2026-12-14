@@ -1,0 +1,29 @@
+{
+  "slug": "deadlock",
+  "name": "Deadlock",
+  "steamAppId": 1422450,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://deadlock.wiki/",
+          "name": "Deadlock Wiki",
+          "line": "Community wiki for heroes, items, mechanics and the map.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Stats",
+      "resources": [
+        {
+          "url": "https://statlocker.gg/",
+          "name": "Statlocker",
+          "line": "Hero win rates, tier lists, builds and match history.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

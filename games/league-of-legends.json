@@ -1,0 +1,28 @@
+{
+  "slug": "league-of-legends",
+  "name": "League of Legends",
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://wiki.leagueoflegends.com/",
+          "name": "League of Legends Wiki",
+          "line": "Official wiki for champions, items, runes and patch history.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Builds",
+      "resources": [
+        {
+          "url": "https://u.gg/",
+          "name": "U.GG",
+          "line": "Champion builds, runes, counters and tier lists by rank.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rust",
+  "name": "Rust",
+  "steamAppId": 252490,
+  "sections": [
+    {
+      "title": "Guides",
+      "resources": [
+        {
+          "url": "https://rusthelp.com/",
+          "name": "RustHelp",
+          "line": "Raid costs, recycling yields, tech tree and monument loot.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

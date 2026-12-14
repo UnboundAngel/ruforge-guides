@@ -1,0 +1,18 @@
+{
+  "slug": "counter-strike-2",
+  "name": "Counter-Strike 2",
+  "steamAppId": 730,
+  "sections": [
+    {
+      "title": "Lineups",
+      "resources": [
+        {
+          "url": "https://csnades.gg/",
+          "name": "CSNADES",
+          "line": "Smoke, molotov and flash lineups for every map, each with a video.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

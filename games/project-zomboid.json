@@ -1,0 +1,29 @@
+{
+  "slug": "project-zomboid",
+  "name": "Project Zomboid",
+  "steamAppId": 108600,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://pzwiki.net/",
+          "name": "PZwiki",
+          "line": "Official wiki for skills, items, recipes, vehicles and survival basics.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Maps",
+      "resources": [
+        {
+          "url": "https://pzmap.org/",
+          "name": "PZ Map",
+          "line": "Zoomable map of Knox Country for Build 42 and Build 41.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "warframe",
+  "name": "Warframe",
+  "steamAppId": 230410,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://wiki.warframe.com/",
+          "name": "Warframe Wiki",
+          "line": "Official wiki for frames, weapons, mods, drop tables and quests.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Builds",
+      "resources": [
+        {
+          "url": "https://overframe.gg/",
+          "name": "Overframe",
+          "line": "Community builds, mod loadouts and tier lists.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Trading",
+      "resources": [
+        {
+          "url": "https://warframe.market/",
+          "name": "warframe.market",
+          "line": "Player prices for sets, parts, mods and relics. Trading needs an account.",
+          "open": "browser"
+        }
+      ]
+    }
+  ]
+}

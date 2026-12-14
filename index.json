@@ -2,6 +2,54 @@
   "version": 1,
   "games": [
     {
+      "slug": "apex-legends",
+      "name": "Apex Legends",
+      "steamAppId": 1172470
+    },
+    {
+      "slug": "arc-raiders",
+      "name": "ARC Raiders",
+      "steamAppId": 1808500
+    },
+    {
+      "slug": "baldurs-gate-3",
+      "name": "Baldur's Gate 3",
+      "steamAppId": 1086940
+    },
+    {
+      "slug": "counter-strike-2",
+      "name": "Counter-Strike 2",
+      "steamAppId": 730
+    },
+    {
+      "slug": "deadlock",
+      "name": "Deadlock",
+      "steamAppId": 1422450
+    },
+    {
+      "slug": "dota-2",
+      "name": "Dota 2",
+      "steamAppId": 570
+    },
+    {
+      "slug": "elden-ring",
+      "name": "Elden Ring",
+      "steamAppId": 1245620
+    },
+    {
+      "slug": "fortnite",
+      "name": "Fortnite"
+    },
+    {
+      "slug": "hollow-knight-silksong",
+      "name": "Hollow Knight: Silksong",
+      "steamAppId": 1030300
+    },
+    {
+      "slug": "league-of-legends",
+      "name": "League of Legends"
+    },
+    {
       "slug": "minecraft",
       "name": "Minecraft",
       "msStoreId": "9NBLGGH2JHXJ",
@@ -9,6 +57,46 @@
         "Minecraft Java",
         "Minecraft Java Edition"
       ]
+    },
+    {
+      "slug": "palworld",
+      "name": "Palworld",
+      "steamAppId": 1623730
+    },
+    {
+      "slug": "path-of-exile-2",
+      "name": "Path of Exile 2",
+      "steamAppId": 2694490
+    },
+    {
+      "slug": "project-zomboid",
+      "name": "Project Zomboid",
+      "steamAppId": 108600
+    },
+    {
+      "slug": "pubg-battlegrounds",
+      "name": "PUBG: Battlegrounds",
+      "steamAppId": 578080
+    },
+    {
+      "slug": "rust",
+      "name": "Rust",
+      "steamAppId": 252490
+    },
+    {
+      "slug": "stardew-valley",
+      "name": "Stardew Valley",
+      "steamAppId": 413150
+    },
+    {
+      "slug": "terraria",
+      "name": "Terraria",
+      "steamAppId": 105600
+    },
+    {
+      "slug": "warframe",
+      "name": "Warframe",
+      "steamAppId": 230410
     }
   ]
 }

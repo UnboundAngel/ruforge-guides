@@ -1,0 +1,29 @@
+{
+  "slug": "apex-legends",
+  "name": "Apex Legends",
+  "steamAppId": 1172470,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://apexlegends.wiki.gg/",
+          "name": "Apex Legends Wiki",
+          "line": "Community wiki for legends, weapons, maps and patch history.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Map rotation",
+      "resources": [
+        {
+          "url": "https://apexlegendsstatus.com/current-map",
+          "name": "Apex Legends Status",
+          "line": "Current and upcoming map rotation for pubs and ranked, plus server status.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "stardew-valley",
+  "name": "Stardew Valley",
+  "steamAppId": 413150,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://stardewvalleywiki.com/",
+          "name": "Stardew Valley Wiki",
+          "line": "Official wiki for crops, villagers, gifts, bundles and fishing.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Tools",
+      "resources": [
+        {
+          "url": "https://stardew.app/",
+          "name": "stardew.app",
+          "line": "Upload your save to track bundles, museum, recipes and the rest of perfection.",
+          "open": "browser"
+        }
+      ]
+    }
+  ]
+}

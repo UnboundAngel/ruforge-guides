@@ -1,0 +1,29 @@
+{
+  "slug": "dota-2",
+  "name": "Dota 2",
+  "steamAppId": 570,
+  "sections": [
+    {
+      "title": "Stats",
+      "resources": [
+        {
+          "url": "https://www.dotabuff.com/",
+          "name": "Dotabuff",
+          "line": "Hero and item win rates, meta trends and match history.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Builds",
+      "resources": [
+        {
+          "url": "https://dota2protracker.com/",
+          "name": "Dota 2 Pro Tracker",
+          "line": "Item and skill builds pulled from pro and top-rank matches.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

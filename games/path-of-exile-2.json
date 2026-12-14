@@ -1,0 +1,40 @@
+{
+  "slug": "path-of-exile-2",
+  "name": "Path of Exile 2",
+  "steamAppId": 2694490,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://www.poe2wiki.net/",
+          "name": "PoE2 Wiki",
+          "line": "Community wiki for skills, items, ascendancies, bosses and mechanics.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Databases",
+      "resources": [
+        {
+          "url": "https://poe2db.tw/",
+          "name": "PoE2DB",
+          "line": "Searchable database of items, uniques, gems, modifiers and the passive tree.",
+          "open": "glance"
+        }
+      ]
+    },
+    {
+      "title": "Builds",
+      "resources": [
+        {
+          "url": "https://maxroll.gg/poe2/build-guides",
+          "name": "Maxroll Build Guides",
+          "line": "Tested build guides for leveling, league start and endgame, with tier lists.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

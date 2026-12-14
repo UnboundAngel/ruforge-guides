@@ -1,0 +1,18 @@
+{
+  "slug": "pubg-battlegrounds",
+  "name": "PUBG: Battlegrounds",
+  "steamAppId": 578080,
+  "sections": [
+    {
+      "title": "Maps",
+      "resources": [
+        {
+          "url": "https://pubgmap.io/",
+          "name": "PUBG Map",
+          "line": "Interactive maps with vehicle, boat and loot spawn locations.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
