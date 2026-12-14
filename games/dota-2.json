@@ -1,0 +1,18 @@
+{
+  "slug": "dota-2",
+  "name": "Dota 2",
+  "steamAppId": 570,
+  "sections": [
+    {
+      "title": "Stats",
+      "resources": [
+        {
+          "url": "https://www.dotabuff.com/",
+          "name": "Dotabuff",
+          "line": "Hero and item win rates, meta trends and match history.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
