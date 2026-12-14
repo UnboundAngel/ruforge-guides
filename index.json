@@ -2,6 +2,11 @@
   "version": 1,
   "games": [
     {
+      "slug": "counter-strike-2",
+      "name": "Counter-Strike 2",
+      "steamAppId": 730
+    },
+    {
       "slug": "dota-2",
       "name": "Dota 2",
       "steamAppId": 570
