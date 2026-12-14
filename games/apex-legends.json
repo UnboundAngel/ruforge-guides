@@ -1,0 +1,18 @@
+{
+  "slug": "apex-legends",
+  "name": "Apex Legends",
+  "steamAppId": 1172470,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://apexlegends.wiki.gg/",
+          "name": "Apex Legends Wiki",
+          "line": "Community wiki for legends, weapons, maps and patch history.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
