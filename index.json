@@ -42,6 +42,10 @@
       "steamAppId": 1030300
     },
     {
+      "slug": "league-of-legends",
+      "name": "League of Legends"
+    },
+    {
       "slug": "minecraft",
       "name": "Minecraft",
       "msStoreId": "9NBLGGH2JHXJ",
