@@ -1,0 +1,18 @@
+{
+  "slug": "deadlock",
+  "name": "Deadlock",
+  "steamAppId": 1422450,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://deadlock.wiki/",
+          "name": "Deadlock Wiki",
+          "line": "Community wiki for heroes, items, mechanics and the map.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

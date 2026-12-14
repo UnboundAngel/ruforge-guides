@@ -12,6 +12,11 @@
       "steamAppId": 730
     },
     {
+      "slug": "deadlock",
+      "name": "Deadlock",
+      "steamAppId": 1422450
+    },
+    {
       "slug": "dota-2",
       "name": "Dota 2",
       "steamAppId": 570
