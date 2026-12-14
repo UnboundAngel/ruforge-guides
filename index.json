@@ -9,6 +9,11 @@
         "Minecraft Java",
         "Minecraft Java Edition"
       ]
+    },
+    {
+      "slug": "path-of-exile-2",
+      "name": "Path of Exile 2",
+      "steamAppId": 2694490
     }
   ]
 }

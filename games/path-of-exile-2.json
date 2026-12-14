@@ -1,0 +1,18 @@
+{
+  "slug": "path-of-exile-2",
+  "name": "Path of Exile 2",
+  "steamAppId": 2694490,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://www.poe2wiki.net/",
+          "name": "PoE2 Wiki",
+          "line": "Community wiki for skills, items, ascendancies, bosses and mechanics.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
