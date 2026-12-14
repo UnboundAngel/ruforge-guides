@@ -1,0 +1,18 @@
+{
+  "slug": "stardew-valley",
+  "name": "Stardew Valley",
+  "steamAppId": 413150,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://stardewvalleywiki.com/",
+          "name": "Stardew Valley Wiki",
+          "line": "Official wiki for crops, villagers, gifts, bundles and fishing.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

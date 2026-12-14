@@ -51,6 +51,11 @@
       "steamAppId": 252490
     },
     {
+      "slug": "stardew-valley",
+      "name": "Stardew Valley",
+      "steamAppId": 413150
+    },
+    {
       "slug": "warframe",
       "name": "Warframe",
       "steamAppId": 230410
