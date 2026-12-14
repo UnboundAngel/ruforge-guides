@@ -24,6 +24,11 @@
       "slug": "path-of-exile-2",
       "name": "Path of Exile 2",
       "steamAppId": 2694490
+    },
+    {
+      "slug": "pubg-battlegrounds",
+      "name": "PUBG: Battlegrounds",
+      "steamAppId": 578080
     }
   ]
 }
