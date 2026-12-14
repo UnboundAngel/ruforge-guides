@@ -56,6 +56,11 @@
       "steamAppId": 2694490
     },
     {
+      "slug": "project-zomboid",
+      "name": "Project Zomboid",
+      "steamAppId": 108600
+    },
+    {
       "slug": "pubg-battlegrounds",
       "name": "PUBG: Battlegrounds",
       "steamAppId": 578080

@@ -1,0 +1,18 @@
+{
+  "slug": "project-zomboid",
+  "name": "Project Zomboid",
+  "steamAppId": 108600,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://pzwiki.net/",
+          "name": "PZwiki",
+          "line": "Official wiki for skills, items, recipes, vehicles and survival basics.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
