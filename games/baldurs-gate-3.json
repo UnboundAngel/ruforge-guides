@@ -1,0 +1,18 @@
+{
+  "slug": "baldurs-gate-3",
+  "name": "Baldur's Gate 3",
+  "steamAppId": 1086940,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://bg3.wiki/",
+          "name": "bg3.wiki",
+          "line": "Community wiki for classes, quests, companions, items and rules.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
