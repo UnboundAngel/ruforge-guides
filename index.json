@@ -12,6 +12,11 @@
       "steamAppId": 570
     },
     {
+      "slug": "hollow-knight-silksong",
+      "name": "Hollow Knight: Silksong",
+      "steamAppId": 1030300
+    },
+    {
       "slug": "minecraft",
       "name": "Minecraft",
       "msStoreId": "9NBLGGH2JHXJ",

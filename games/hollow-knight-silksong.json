@@ -1,0 +1,18 @@
+{
+  "slug": "hollow-knight-silksong",
+  "name": "Hollow Knight: Silksong",
+  "steamAppId": 1030300,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://hollowknight.wiki/w/Hollow_Knight:_Silksong",
+          "name": "Hollow Knight Wiki",
+          "line": "Community wiki for Silksong areas, bosses, tools, crests and quests.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
