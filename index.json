@@ -37,6 +37,10 @@
       "steamAppId": 1245620
     },
     {
+      "slug": "fortnite",
+      "name": "Fortnite"
+    },
+    {
       "slug": "hollow-knight-silksong",
       "name": "Hollow Knight: Silksong",
       "steamAppId": 1030300
