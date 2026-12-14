@@ -81,6 +81,11 @@
       "steamAppId": 413150
     },
     {
+      "slug": "terraria",
+      "name": "Terraria",
+      "steamAppId": 105600
+    },
+    {
       "slug": "warframe",
       "name": "Warframe",
       "steamAppId": 230410

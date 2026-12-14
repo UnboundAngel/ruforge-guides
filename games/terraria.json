@@ -1,0 +1,18 @@
+{
+  "slug": "terraria",
+  "name": "Terraria",
+  "steamAppId": 105600,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://terraria.wiki.gg/",
+          "name": "Terraria Wiki",
+          "line": "Official wiki for items, crafting, bosses, NPCs and biomes.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
