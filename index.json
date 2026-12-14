@@ -7,6 +7,11 @@
       "steamAppId": 1172470
     },
     {
+      "slug": "arc-raiders",
+      "name": "ARC Raiders",
+      "steamAppId": 1808500
+    },
+    {
       "slug": "baldurs-gate-3",
       "name": "Baldur's Gate 3",
       "steamAppId": 1086940

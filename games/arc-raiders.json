@@ -1,0 +1,18 @@
+{
+  "slug": "arc-raiders",
+  "name": "ARC Raiders",
+  "steamAppId": 1808500,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://arcraiders.wiki/",
+          "name": "ARC Raiders Wiki",
+          "line": "Community wiki for ARCs, items, quests and maps.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
