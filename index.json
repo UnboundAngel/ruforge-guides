@@ -36,6 +36,11 @@
       ]
     },
     {
+      "slug": "palworld",
+      "name": "Palworld",
+      "steamAppId": 1623730
+    },
+    {
       "slug": "path-of-exile-2",
       "name": "Path of Exile 2",
       "steamAppId": 2694490

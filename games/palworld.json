@@ -1,0 +1,18 @@
+{
+  "slug": "palworld",
+  "name": "Palworld",
+  "steamAppId": 1623730,
+  "sections": [
+    {
+      "title": "Databases",
+      "resources": [
+        {
+          "url": "https://paldb.cc/en/",
+          "name": "Paldb",
+          "line": "Pals, breeding calculator, work suitability, items and maps.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
