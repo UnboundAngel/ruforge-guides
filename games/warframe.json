@@ -13,6 +13,17 @@
           "open": "glance"
         }
       ]
+    },
+    {
+      "title": "Builds",
+      "resources": [
+        {
+          "url": "https://overframe.gg/",
+          "name": "Overframe",
+          "line": "Community builds, mod loadouts and tier lists.",
+          "open": "glance"
+        }
+      ]
     }
   ]
 }
