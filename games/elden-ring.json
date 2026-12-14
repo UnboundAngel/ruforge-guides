@@ -1,0 +1,18 @@
+{
+  "slug": "elden-ring",
+  "name": "Elden Ring",
+  "steamAppId": 1245620,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://eldenring.wiki.fextralife.com/",
+          "name": "Elden Ring Wiki",
+          "line": "Weapons, builds, bosses, quests and maps, including Shadow of the Erdtree.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}

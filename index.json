@@ -32,6 +32,11 @@
       "steamAppId": 570
     },
     {
+      "slug": "elden-ring",
+      "name": "Elden Ring",
+      "steamAppId": 1245620
+    },
+    {
       "slug": "hollow-knight-silksong",
       "name": "Hollow Knight: Silksong",
       "steamAppId": 1030300
