@@ -1,0 +1,18 @@
+{
+  "slug": "warframe",
+  "name": "Warframe",
+  "steamAppId": 230410,
+  "sections": [
+    {
+      "title": "Wikis",
+      "resources": [
+        {
+          "url": "https://wiki.warframe.com/",
+          "name": "Warframe Wiki",
+          "line": "Official wiki for frames, weapons, mods, drop tables and quests.",
+          "open": "glance"
+        }
+      ]
+    }
+  ]
+}
